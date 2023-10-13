@@ -294,3 +294,6 @@ If allow constant / literal ( PREFIX: **"@"** ) at a Variable initializer / argu
 * @I : int
 * @R : real
 * @S : string
+* @I[] : int array
+* @R[] : real array
+* @S[] : string array
